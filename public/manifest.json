@@ -1,0 +1,56 @@
+{
+  "name": "Boxpressd Examples React Native",
+  "short_name": "Boxpressd",
+  "description": "Examples and starter integrations for the Boxpressd React Native SDK.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#d3a966",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/icon.png",
+      "sizes": "1024x1024",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/android-icon-foreground.png",
+      "sizes": "432x432",
+      "type": "image/png"
+    },
+    {
+      "src": "/android-icon-monochrome.png",
+      "sizes": "432x432",
+      "type": "image/png",
+      "purpose": "monochrome"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "/home-dark.png",
+      "sizes": "800x1424",
+      "type": "image/jpg"
+    },
+    {
+      "src": "/home-light.png",
+      "sizes": "800x1424",
+      "type": "image/jpg"
+    },
+    {
+      "src": "/explore-dark.png",
+      "sizes": "800x1424",
+      "type": "image/jpg"
+    },
+    {
+      "src": "/explore-light.png",
+      "sizes": "800x1424",
+      "type": "image/jpg"
+    }
+  ]
+}
